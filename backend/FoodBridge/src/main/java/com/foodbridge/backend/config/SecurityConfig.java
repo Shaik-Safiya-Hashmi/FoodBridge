@@ -47,16 +47,15 @@ public class SecurityConfig {
                 return config;
             }))
 
-            .authorizeHttpRequests(auth -> auth
-            	.requestMatchers(org.springframework.http.HttpMethod.OPTIONS, "/**").permitAll()
-                .requestMatchers(
-                    "/api/auth/register",
-                    "/api/auth/login",
-                    "/test"
-                ).permitAll()
-                .requestMatchers("/api/auth/**").authenticated()
-                .anyRequest().authenticated()
-            )
+
+.authorizeHttpRequests(auth -> auth
+    .requestMatchers(
+        org.springframework.http.HttpMethod.OPTIONS, "/**"
+    ).permitAll()
+    .requestMatchers("/api/auth/**", "/test").permitAll()
+    .anyRequest().authenticated()
+)
+
 
             .formLogin(form -> form.disable())
             .httpBasic(basic -> basic.disable())
