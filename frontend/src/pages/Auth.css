@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+    --forest: #173f32;
+    --green: #245c46;
+    --lime: #c7df9b;
+    --cream: #faf8f1;
+    --muted: #777e75;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.auth-visual {
+    min-height: 100vh;
+    position: relative;
+    color: white;
+    background:
+        linear-gradient(180deg, rgba(12, 43, 31, .25), rgba(12, 43, 31, .94)),
+        url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85') center/cover;
+}
+
+.visual-overlay {
+    min-height: 100vh;
+    padding: 42px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand,
+.mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    color: white;
+}
+
+.brand svg,
+.mobile-brand svg {
+    color: var(--lime);
+}
+
+.visual-content {
+    max-width: 520px;
+    margin-bottom: 50px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #789d69;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.visual-content .eyebrow {
+    color: var(--lime);
+}
+
+.visual-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.12;
+    margin: 0 0 22px;
+}
+
+.visual-content p {
+    color: #e1e9df;
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 410px;
+}
+
+.visual-footer {
+    color: #d5dfd2;
+    font-size: 13px;
+}
+
+.auth-form-section {
+    padding: 55px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-form-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+.auth-form-container h2 {
+    color: var(--forest);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 3.5vw, 43px);
+    margin: 0 0 8px;
+}
+
+.auth-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 28px;
+}
+
+.field-label {
+    display: block;
+    color: #34443a;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 18px 0 9px;
+}
+
+.optional {
+    color: #969b92;
+    font-weight: 400;
+}
+
+.role-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.role-card {
+    border: 1px solid #e3e7dc;
+    border-radius: 13px;
+    background: #fff;
+    color: var(--forest);
+    padding: 15px 9px;
+    min-height: 133px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 8px;
+    transition: .2s ease;
+    font-family: inherit;
+}
+
+.role-card svg {
+    color: #6b9563;
+}
+
+.role-card strong {
+    font-size: 12px;
+}
+
+.role-card small {
+    color: #858d82;
+    font-size: 10px;
+    line-height: 1.45;
+}
+
+.role-card:hover {
+    border-color: #8da77c;
+    transform: translateY(-2px);
+}
+
+.role-card.selected {
+    background: #edf4e6;
+    border: 1.5px solid #668b59;
+    box-shadow: 0 4px 14px rgba(36, 92, 70, .08);
+}
+
+.input-wrap {
+    height: 49px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e1e5dc;
+    background: white;
+    border-radius: 9px;
+    padding: 0 14px;
+    transition: .2s;
+}
+
+.input-wrap:focus-within {
+    border-color: #638a64;
+    box-shadow: 0 0 0 3px rgba(99, 138, 100, .1);
+}
+
+.input-wrap svg {
+    color: #8a9686;
+    flex-shrink: 0;
+}
+
+.input-wrap input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #263d30;
+    font: inherit;
+    font-size: 13px;
+}
+
+.input-wrap input::placeholder {
+    color: #b0b6ac;
+}
+
+.auth-submit {
+    width: 100%;
+    min-height: 51px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 9px;
+    background: var(--forest);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: .2s;
+}
+
+.auth-submit:hover:not(:disabled) {
+    background: #286047;
+    transform: translateY(-2px);
+}
+
+.auth-submit:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+.auth-switch {
+    margin-top: 22px;
+    text-align: center;
+    color: #858d82;
+    font-size: 13px;
+}
+
+.auth-switch a {
+    color: var(--green);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.auth-error,
+.auth-success {
+    font-size: 13px;
+    padding: 11px 13px;
+    border-radius: 8px;
+    margin-top: 17px;
+}
+
+.auth-error {
+    color: #a83232;
+    background: #fff0ef;
+}
+
+.auth-success {
+    color: #286047;
+    background: #eaf4e9;
+}
+
+.mobile-brand {
+    display: none;
+    color: var(--forest);
+    margin-bottom: 28px;
+}
+
+@media (max-width: 950px) {
+    .auth-page {
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+
+    .auth-form-section {
+        padding: 40px 6%;
+    }
+
+    .role-grid {
+        gap: 7px;
+    }
+}
+
+@media (max-width: 700px) {
+    .auth-page {
+        display: block;
+    }
+
+    .auth-visual {
+        display: none;
+    }
+
+    .auth-form-section {
+        min-height: 100vh;
+        padding: 35px 7%;
+    }
+
+    .mobile-brand {
+        display: flex;
+    }
+
+    .role-card {
+        min-height: 125px;
+    }
+}
+
+@media (max-width: 400px) {
+    .role-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .role-card {
+        min-height: auto;
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .role-card small {
+        width: 100%;
+    }
+}
+
+
+.login-welcome-icon {
+    width: 57px;
+    height: 57px;
+    border-radius: 17px;
+    background: #eaf1e2;
+    color: #245c46;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #788477;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    color: #245c46;
+}

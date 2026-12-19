@@ -1,0 +1,124 @@
+
+.impact-section {
+  background: #173f35;
+  padding: 90px 7%;
+  color: #f6f3e9;
+}
+
+.impact-heading {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 55px;
+}
+
+.impact-heading > span {
+  color: #a7c99f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.impact-heading h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin-top: 20px;
+}
+
+.impact-heading h2 em {
+  color: #b7d5a9;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.impact-heading > p {
+  color: #c2d0c5;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 16px;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1450px;
+  margin: auto;
+  gap: 18px;
+}
+
+.impact-card {
+  position: relative;
+  padding: 30px 25px;
+  min-height: 205px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.045);
+  transition: transform 0.25s ease, background 0.25s ease;
+  overflow: hidden;
+}
+
+.impact-card:hover {
+  transform: translateY(-7px);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.impact-icon {
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #315b4c;
+  color: #c4e2b5;
+}
+
+.impact-card h3 {
+  font-size: 34px;
+  margin-top: 24px;
+  letter-spacing: -1px;
+}
+
+.impact-card > p {
+  color: #bdcfc1;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.impact-number {
+  position: absolute;
+  top: 23px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.24);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .impact-section {
+    padding: 65px 5%;
+  }
+
+  .impact-grid {
+    gap: 12px;
+  }
+
+  .impact-card {
+    padding: 22px 16px;
+    min-height: 180px;
+  }
+
+  .impact-card h3 {
+    font-size: 27px;
+  }
+
+  .impact-card > p {
+    font-size: 11px;
+  }
+}
